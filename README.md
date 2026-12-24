@@ -129,7 +129,7 @@ The first command tests the index against a scan, the gate, the merge, and the d
 synthetic target. The second checks the files that were copied unchanged against the hashes in
 `SOURCE_MANIFEST.json`.
 
-## Third-party code
+## License
 
-The runtime builds on Spec-Bench, EAGLE, CaDDTree and SWIFT. See
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+DraftBridge is released under the [Apache License 2.0](LICENSE). The bundled code of Spec-Bench, EAGLE,
+CaDDTree and SWIFT keeps its own licenses, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

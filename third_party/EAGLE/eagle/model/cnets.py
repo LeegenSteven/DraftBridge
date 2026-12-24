@@ -1,4 +1,5 @@
 # coding=utf-8
+# Modified for DraftBridge: records which checkpoint file the target embedding was read from.
 # Copyright 2022 EleutherAI and the HuggingFace Inc. team. All rights reserved.
 #
 # This code is based on EleutherAI's GPT-NeoX library and the GPT-NeoX

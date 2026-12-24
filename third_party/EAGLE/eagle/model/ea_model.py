@@ -1,3 +1,4 @@
+# Modified for DraftBridge: records and checks the drafter weights while loading them.
 import copy
 import json
 import time

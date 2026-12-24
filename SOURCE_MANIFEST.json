@@ -177,11 +177,6 @@
       "sha256": "5ab95137f63b61f756057927b2af427ffa0bc351384d99e334a9da853fcbfa7e",
       "byte_exact": true
     },
-    "third_party/EAGLE/eagle/model/cnets.py": {
-      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/model/cnets.py",
-      "sha256": "3bd2c238fbe1c8606ac9bc872a5971833e019286cbc2b7a3f4076a576b82db7b",
-      "byte_exact": true
-    },
     "third_party/EAGLE/eagle/model/cnets1.py": {
       "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/model/cnets1.py",
       "sha256": "adf4cb86aba30610b05f3b78742d1e448c4523c8e96b92501b9de37419979261",
@@ -190,11 +185,6 @@
     "third_party/EAGLE/eagle/model/configs.py": {
       "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/model/configs.py",
       "sha256": "14ae62877cd9ab12c9076fc70fe940714b9ca980865b00ba974de340df2d1ac5",
-      "byte_exact": true
-    },
-    "third_party/EAGLE/eagle/model/ea_model.py": {
-      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/model/ea_model.py",
-      "sha256": "1568ee6ccce07fcd5d7330d228023c328b6dc05a5b50d66affc6d3772bcd73d8",
       "byte_exact": true
     },
     "third_party/EAGLE/eagle/model/kv_cache.py": {
