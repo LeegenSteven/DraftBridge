@@ -1,0 +1,9 @@
+{
+  "tree_nodes": 60,
+  "depth": 5,
+  "top_k": 10,
+  "draft_sync_chunk_size": 256,
+  "draft_rope_policy": "fp32_cache_v1",
+  "allow_bf16_reduced_precision_reduction": false,
+  "seed": 1234
+}

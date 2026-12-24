@@ -1,0 +1,251 @@
+{
+  "schema": "draftbridge_code_provenance_v1",
+  "upstream_source_manifest_sha256": "d46424f2d3e29f6859d9597b1cc17374d1d76f1c4398199cadc1cf17d53d6212",
+  "files": {
+    "runtime/model/draft_tree_decoding/__init__.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/draft_tree_decoding/__init__.py",
+      "sha256": "708afed135c22a14d74cf42e57f2370d1e99560a08824f7e55a224916ad1000b",
+      "byte_exact": true
+    },
+    "runtime/model/draft_tree_decoding/_expansion.py": {
+      "source_member": "eagle-draftbridge-canitedit-full-20261118/model/draft_tree_decoding/_expansion.py",
+      "sha256": "fabadb2a7514f0548c69f62d9ede44af387afb379858ffdfc26272d40bb4c9fe",
+      "byte_exact": true
+    },
+    "runtime/model/draft_tree_decoding/backend.py": {
+      "source_member": "eagle-draftbridge-canitedit-full-20261118/model/draft_tree_decoding/backend.py",
+      "sha256": "dd4f0e638e8d137167206f1adcc73405175fff0e35ec385dcc7bfa93fc062859",
+      "byte_exact": true
+    },
+    "runtime/model/draft_tree_decoding/draft_rope.py": {
+      "source_member": "eagle-draftbridge-canitedit-full-20261118/model/draft_tree_decoding/draft_rope.py",
+      "sha256": "f73c30247cf33be1301a5104153c603357ebcd2d2c861a4bccfbdb64b5639504",
+      "byte_exact": true
+    },
+    "runtime/model/draft_tree_decoding/invariant_attention.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/draft_tree_decoding/invariant_attention.py",
+      "sha256": "12212d42eadc3437ceb1a4fd6ac26d54115f52065c4c1fdef14be52aebbc88a2",
+      "byte_exact": true
+    },
+    "runtime/model/draft_tree_decoding/invariant_ops.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/draft_tree_decoding/invariant_ops.py",
+      "sha256": "c204dcefe117f6e6cc803ec68db93b2b04fc27468725fd84322ce166ff6b5abf",
+      "byte_exact": true
+    },
+    "runtime/model/draft_tree_decoding/invariant_target.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/draft_tree_decoding/invariant_target.py",
+      "sha256": "572e6e175abc74b844b91ead33815539eda639827b78bacf1c5f939c6de77e95",
+      "byte_exact": true
+    },
+    "runtime/model/draft_tree_decoding/tree.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/draft_tree_decoding/tree.py",
+      "sha256": "12b210c431c07e930c0cecc719757360d69bf3e1aad3d8e1aa5dbc73523d495b",
+      "byte_exact": true
+    },
+    "runtime/model/ngram_dflash_ablation/__init__.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/ngram_dflash_ablation/__init__.py",
+      "sha256": "ad807a1d5ca5dc1ac3baa5f12ad2771456eee4d813687a8934a8af3b21de97d5",
+      "byte_exact": true
+    },
+    "runtime/model/ngram_dflash_ablation/backend.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/ngram_dflash_ablation/backend.py",
+      "sha256": "d68485847a3ea4a9fa92a27813d214cdb81e1369a70ceb8dab70686897cac0a2",
+      "byte_exact": true
+    },
+    "runtime/model/ngram_dflash_ablation/bridge.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/ngram_dflash_ablation/bridge.py",
+      "sha256": "728ce6bbf3fcb4124dca5566dc2059c61e74063362a89c2c6b5a8bcd33625f9e",
+      "byte_exact": true
+    },
+    "runtime/model/ngram_dflash_ablation/conditioning.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/ngram_dflash_ablation/conditioning.py",
+      "sha256": "f7286778e16ee94e2299b99c3302f04086a6997c45a9c355edf40fd860e8f444",
+      "byte_exact": true
+    },
+    "runtime/model/ngram_dflash_ablation/invariant_target.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/ngram_dflash_ablation/invariant_target.py",
+      "sha256": "af6c25cff95d4b34277636bfe324e031969dc48c9f184bec2dfba39c71eb6176",
+      "byte_exact": true
+    },
+    "runtime/model/ngram_dflash_ablation/prefix_policy.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/ngram_dflash_ablation/prefix_policy.py",
+      "sha256": "2e9e69dc7e35dd4ac4d4ea98a22968269448db093d9e905b81f4f78a03c63011",
+      "byte_exact": true
+    },
+    "runtime/model/ngram_dflash_ablation/retrieval.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/ngram_dflash_ablation/retrieval.py",
+      "sha256": "a60ff8c55ea41f9f85e8604078af9f2ea435aae3e32a38035241f3592b644468",
+      "byte_exact": true
+    },
+    "runtime/model/ngram_dflash_ablation/round_gate.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/ngram_dflash_ablation/round_gate.py",
+      "sha256": "bbc8b57158229bd6042ba0ff1cc0789e4d8eeda35e546cfa037da32d64426586",
+      "byte_exact": true
+    },
+    "runtime/model/ngram_dflash_ablation/source_index.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/ngram_dflash_ablation/source_index.py",
+      "sha256": "4b4c8ea2f409e4135634f2b261c4ac670222f7237fbd736304d5232290dbf517",
+      "byte_exact": true
+    },
+    "runtime/model/ngram_dflash_ablation/tree_builder.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/ngram_dflash_ablation/tree_builder.py",
+      "sha256": "86f79a36b00628e6edee5ffcf8d9d3cf3d6a1b0eb170f412fde6077e1ec09745",
+      "byte_exact": true
+    },
+    "runtime/model/ngram_dflash_ablation/types.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/ngram_dflash_ablation/types.py",
+      "sha256": "9292b3bfe39baaf168243ad1a08a72df474bb7135fb458f118935a0dfcf720b1",
+      "byte_exact": true
+    },
+    "runtime/paper/__init__.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/paper/__init__.py",
+      "sha256": "f542ddb88bf253fdae8f5845c7eddaba1873d2099a18e29240d078e601276676",
+      "byte_exact": true
+    },
+    "runtime/paper/builders.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/paper/builders.py",
+      "sha256": "6690ba48c8f475757644f22ad601dc1f455f072b94b407a757bc5ff50e262120",
+      "byte_exact": true
+    },
+    "runtime/paper/generation.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/paper/generation.py",
+      "sha256": "fd36b75fe87d556c9ac747e99b4424dba74f1797dc98802337911fbc26a745a2",
+      "byte_exact": true
+    },
+    "runtime/paper/io.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/paper/io.py",
+      "sha256": "c4a24859952d1b8a45b735bd30376bb0a2170fd1ba33fd83ee1049a9fd33d57e",
+      "byte_exact": true
+    },
+    "runtime/paper/rasd_index.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/paper/rasd_index.py",
+      "sha256": "9d889d45fb01473a9ff2d8519130bd85bd97ba959bd5841d4b6bff1bde5778c3",
+      "byte_exact": true
+    },
+    "runtime/paper/sdpa_target.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/paper/sdpa_target.py",
+      "sha256": "fd47626ce71fa1c23ffafcd8af17dced191959c90a0c292204c8f1ac0a5b8e35",
+      "byte_exact": true
+    },
+    "runtime/qwen_bridge/cache.py": {
+      "source_member": "draftbridge-qwen3-experiments-20261018-r1/qwen_bridge/cache.py",
+      "sha256": "3368efa38dfd709a57e7fe27130f0930a8b364ef42c1026a1fe280a27c24a311",
+      "byte_exact": true
+    },
+    "runtime/qwen_bridge/target.py": {
+      "source_member": "draftbridge-qwen3-experiments-20261018-r1/qwen_bridge/target.py",
+      "sha256": "a92d5404e8dd2618f49e2734b84d6096eca8a965be1d8142993df928bde8de3e",
+      "byte_exact": true
+    },
+    "third_party/CaDDTree/llama/LICENSE": {
+      "source_member": "draftbridge-paper-v1-20261010/third_party/CaDDTree/LICENSE",
+      "sha256": "d39ced5531817c1e3d9efe4d5e39d8ba445b9c1ed3885b225ffa25accfb5eeec",
+      "byte_exact": true
+    },
+    "third_party/CaDDTree/llama/caddtree.py": {
+      "source_member": "draftbridge-paper-v1-20261010/third_party/CaDDTree/caddtree.py",
+      "sha256": "1070d5d44d3404ca6dd68883c8633df55686ed389988279bc8774d3b8bddd40c",
+      "byte_exact": true
+    },
+    "third_party/CaDDTree/qwen/LICENSE": {
+      "source_member": "draftbridge-qwen3-experiments-20261018-r1/vendor/CaDDTree/LICENSE",
+      "sha256": "d39ced5531817c1e3d9efe4d5e39d8ba445b9c1ed3885b225ffa25accfb5eeec",
+      "byte_exact": true
+    },
+    "third_party/CaDDTree/qwen/caddtree.py": {
+      "source_member": "draftbridge-qwen3-experiments-20261018-r1/vendor/CaDDTree/caddtree.py",
+      "sha256": "1070d5d44d3404ca6dd68883c8633df55686ed389988279bc8774d3b8bddd40c",
+      "byte_exact": true
+    },
+    "third_party/EAGLE/LICENSE": {
+      "source_member": "Spec-Bench/model/dtd_vendor/third_party/EAGLE/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "byte_exact": true
+    },
+    "third_party/EAGLE/eagle/__init__.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_exact": true
+    },
+    "third_party/EAGLE/eagle/model/__init__.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/model/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_exact": true
+    },
+    "third_party/EAGLE/eagle/model/choices.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/model/choices.py",
+      "sha256": "5ab95137f63b61f756057927b2af427ffa0bc351384d99e334a9da853fcbfa7e",
+      "byte_exact": true
+    },
+    "third_party/EAGLE/eagle/model/cnets.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/model/cnets.py",
+      "sha256": "3bd2c238fbe1c8606ac9bc872a5971833e019286cbc2b7a3f4076a576b82db7b",
+      "byte_exact": true
+    },
+    "third_party/EAGLE/eagle/model/cnets1.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/model/cnets1.py",
+      "sha256": "adf4cb86aba30610b05f3b78742d1e448c4523c8e96b92501b9de37419979261",
+      "byte_exact": true
+    },
+    "third_party/EAGLE/eagle/model/configs.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/model/configs.py",
+      "sha256": "14ae62877cd9ab12c9076fc70fe940714b9ca980865b00ba974de340df2d1ac5",
+      "byte_exact": true
+    },
+    "third_party/EAGLE/eagle/model/ea_model.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/model/ea_model.py",
+      "sha256": "1568ee6ccce07fcd5d7330d228023c328b6dc05a5b50d66affc6d3772bcd73d8",
+      "byte_exact": true
+    },
+    "third_party/EAGLE/eagle/model/kv_cache.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/model/kv_cache.py",
+      "sha256": "f41d85e0210583a25b2714fea78efceed1efcf68052bae7c156b1a477b0c337b",
+      "byte_exact": true
+    },
+    "third_party/EAGLE/eagle/model/modeling_llama_kv.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/model/modeling_llama_kv.py",
+      "sha256": "615ed5d1d0d702b69cab1383eeec1843bfa209273b8a8d90cd444f8a00a6c478",
+      "byte_exact": true
+    },
+    "third_party/EAGLE/eagle/model/modeling_mixtral_kv.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/model/modeling_mixtral_kv.py",
+      "sha256": "5758e029bac25ab4eaf564b62ea87a66bd71e50abc5b89f3bba29389df4e1fa0",
+      "byte_exact": true
+    },
+    "third_party/EAGLE/eagle/model/modeling_qwen2_kv.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/model/modeling_qwen2_kv.py",
+      "sha256": "a28ef08941952d894ca9cc0e726fd80ad9814283554f7775a82a5939db8db7d6",
+      "byte_exact": true
+    },
+    "third_party/EAGLE/eagle/model/modeling_qwen3_kv.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/model/modeling_qwen3_kv.py",
+      "sha256": "a3cc5ce2f78239da5d26c0dc19a5a6293a1ba330f0e43675fc857bb6a7957a46",
+      "byte_exact": true
+    },
+    "third_party/EAGLE/eagle/model/utils.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/model/utils.py",
+      "sha256": "68dadf1977dd76624f87d0dc5ce9f840783ccaeb7554861f1206daa664367fe9",
+      "byte_exact": true
+    },
+    "third_party/EAGLE/eagle/model/utils_c.py": {
+      "source_member": "draftbridge-hefix-three-ablations-20261018-r1/frozen_runtime/overlay/model/dtd_vendor/third_party/EAGLE/eagle/model/utils_c.py",
+      "sha256": "fa7bee5ea870200756bd48bb27c1dbfb2e8f1d42f4e9c832d6b5d1681ca97f58",
+      "byte_exact": true
+    },
+    "third_party/SWIFT/LICENSE": {
+      "source_member": "draftbridge-host-validation-20261119/upstream_swift/LICENSE",
+      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "byte_exact": true
+    },
+    "third_party/Spec-Bench/LICENSE": {
+      "source_member": "Spec-Bench/LICENSE",
+      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "byte_exact": true
+    },
+    "third_party/Spec-Bench/model/samd/sam/dyn_sam.py": {
+      "source_member": "hemingkx/Spec-Bench fd2c1cd7d2201ef71db4c5f4e455008f017967bf: model/samd/sam/dyn_sam.py",
+      "sha256": "0158b3ef49cbe2668fbbddec4b80d7c5f9972cd9905333dbb52b330b584882ec",
+      "byte_exact": true
+    }
+  }
+}

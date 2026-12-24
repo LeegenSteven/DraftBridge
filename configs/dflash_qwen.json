@@ -1,0 +1,30 @@
+{
+  "numerical_backend": "qwen3_invariant_bf16_v1",
+  "tree_nodes": 60,
+  "target_layer_ids": [
+    1,
+    9,
+    17,
+    25,
+    33
+  ],
+  "seed": 1234,
+  "caddtree_vendor_path": "third_party/CaDDTree/qwen",
+  "draft_cost_seconds": 0.007781381020322442,
+  "latency_model": {
+    "features": [
+      "intercept",
+      "tree_nodes",
+      "context_fraction",
+      "tree_nodes_times_context_fraction"
+    ],
+    "coefficients": [
+      0.03992592478415472,
+      0.00016723823114402504,
+      0.01847788939473295,
+      0.0020523555351778747
+    ],
+    "context_normalizer": 6144.0,
+    "fit": "four_variable_nonnegative_least_squares_exhaustive_active_sets"
+  }
+}

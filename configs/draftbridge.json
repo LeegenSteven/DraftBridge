@@ -1,0 +1,13 @@
+{
+  "widths": [8, 6, 4],
+  "occurrences": 8,
+  "budget": 60,
+  "theta": 0.05,
+  "gate": {"min_match": 6, "rho": 0.5, "min_drafted": 3},
+  "tail": {"code": 39, "general": 5},
+  "tail_by_dataset": {"qwen/humanevalfix": 20},
+  "datasets": {"canitedit": "code", "humanevalfix": "code", "specbench": "general"},
+  "sps_chain": {"llama": 9, "qwen": 5},
+  "pld_lookup": {"max_match": 3, "min_match": 1, "tail": 10},
+  "sam_lookup": {"min_match": 5, "length": {"code": 16, "general": 40}}
+}

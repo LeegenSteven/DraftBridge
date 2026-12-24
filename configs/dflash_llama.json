@@ -1,0 +1,25 @@
+{
+  "numerical_backend": "invariant_bf16_v1",
+  "tree_nodes": 60,
+  "draft_attn_implementation": "eager",
+  "seed": 1234,
+  "vendor_path": "third_party/EAGLE",
+  "caddtree_vendor_path": "third_party/CaDDTree/llama",
+  "draft_cost_seconds": 0.0055626329994993284,
+  "latency_model": {
+    "features": [
+      "intercept",
+      "tree_nodes",
+      "context_fraction",
+      "tree_nodes_times_context_fraction"
+    ],
+    "coefficients": [
+      0.027563704341675575,
+      8.133956236128313e-05,
+      0.018553013955519237,
+      0.0017954926438289867
+    ],
+    "context_normalizer": 6144.0,
+    "fit": "four_variable_nonnegative_least_squares_exhaustive_active_sets"
+  }
+}
